@@ -1,0 +1,1 @@
+Release v2.4 adds semantic vector search, metadata filters, batch queries, and fast document indexing.
